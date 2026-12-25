@@ -1,0 +1,27 @@
+You are given an integer named `x`.
+
+You need to determine whether this number is a palindrome.
+If it is a palindrome, return `true`.
+If it is not, return `false`.
+A palindrome is a number that reads the same forwards and backwards.
+
+Explanation: Reading from right to left gives 01, which is different from 10.
+
+Constraints:
+The number can be negative.
+Range: -2³¹ to 2³¹ - 1
+Follow-up: Can you solve this problem without converting the number into a string?
+
+Examples: Example 1:
+Input: `x = 121`
+Output: `true`
+Explanation: 121 reads the same forwards and backwards.
+
+Example 2:
+Input: `x = -121`
+Output: `false`
+Explanation: It reads as -121 from left to right, and 121- from right to left. Therefore, it is not a palindrome.
+
+Example 3:
+Input: `x = 10`
+Output: `false`
