@@ -52,32 +52,3 @@ for c in range(len(cases)):
     assert solution(cases[c]) == outputs[c], f"Test Failed : {cases[c]}"
 
 print('All test passed :D')
-
-
-class Solution:
-    def romanToInt(self, s: str) -> int:
-        _means = {
-            "I" : 1,
-            "V" : 5,
-            "X" : 10,
-            "L" : 50,
-            "C" : 100,
-            "D" : 500,
-            "M" : 1000
-        }
-    
-        output = 0
-        skip = False
-        for digit in range(0, len(number)):
-            if skip:
-                skip = False
-                continue
-            if (digit+1) < (len(number)):
-                if _means.get(number[digit+1]) > _means.get(number[digit]):
-                    output += (_means.get(number[digit + 1]) - _means.get(number[digit]))
-                    skip = True
-                else:
-                    output += _means.get(number[digit])
-            else:
-                output += _means.get(number[digit])
-        return output
